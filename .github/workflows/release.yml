@@ -12,7 +12,7 @@ jobs:
   create-release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v1
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
       - name: Prepare Release
         run: |
           CURRENT_VERSION_LONG=$(curl --silent "https://api.github.com/repos/SAP/devops-docker-cf-cli/releases" | jq -r '.[].tag_name' | head -n1)
@@ -32,7 +32,7 @@ jobs:
           docker build -t ppiper/cf-cli:${{ env.PIPER_version }} -t ppiper/cf-cli:latest .
           docker push ppiper/cf-cli:${{ env.PIPER_version }}
           docker push ppiper/cf-cli:latest
-      - uses: SAP/project-piper-action@master
+      - uses: SAP/project-piper-action@f17ad180226247ef7f45e40bcb5b20b222b8c04c # master as of 2026-12-07
         with:
           piper-version: latest
           command: githubPublishRelease
