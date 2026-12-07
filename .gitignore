@@ -2,4 +2,3 @@
 .vscode
 *.DS_Store
 test-project
-__pycache__/

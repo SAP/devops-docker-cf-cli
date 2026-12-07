@@ -36,7 +36,7 @@ or moving the accepted artifact to an organization-controlled mirror.
 3. Update the Dockerfile version/URL and the appropriate checksum together in a
    reviewed PR. Build arguments can change URLs or versions, but cannot bypass
    the repository-local digest checks.
-4. Run `python3 -m unittest discover -s tests -v`, build the AMD64 image, and check
+4. Build the AMD64 image and check
    `cf --version`, `btp --version`, and `cf plugins`.
 
 These pins cover the CF CLI and the three plugins only. The BTP installer, base
