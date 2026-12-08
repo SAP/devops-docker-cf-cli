@@ -31,6 +31,11 @@ To build this image locally, open a terminal in the directory of the Dockerfile 
 docker build -t ppiper/cf-cli .
 ```
 
+The CF CLI and plugins use exact releases with repository-local SHA-256 checks.
+Downloads must pass verification before extraction or installation. See
+[download integrity and dependency updates](checksums/README.md) for pinned
+versions, provenance, and the update procedure.
+
 ## Usage
 
 Recommended usage of this image is via [`cloudFoundryDeploy`](https://sap.github.io/jenkins-library/steps/cloudFoundryDeploy/) pipeline step.
